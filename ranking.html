@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="stylesheet.css">
+  
+</head>
+<body>
+    <nav class="navbar navbar-expand-md main-nav px-3">
+        <div class="container-fluid">
+          <div class="justify-content-end">
+            <a class="navbar-brand" href="#">
+            <img src="logo1.png" alt="logo" height="90">
+          </a>
+          </div>
+          <div class="collapse navbar-collapse justify-content-center">
+            <ul class="navbar-nav fs-5">
+              <li class="nav-item px-3"><a class="nav-link text-white" href="#">LiveScore</a></li>
+              <li class="nav-item px-3"><a class="nav-link text-white" href="#">Schedule</a></li>
+              <li class="nav-item px-3"><a class="nav-link text-white" href="#">Ranking</a></li>
+              <li class="nav-item px-3"><a class="nav-link text-white" href="#">News</a></li>
+              <li class="nav-item px-3"><a class="nav-link text-white" href="#">Records</a></li>
+            </ul>
+          </div>
+          <div>
+            <button class="btn text-white" data-bs-toggle="modal" data-bs-target="#vij">Login</button>
+          </div>
+          
+      </nav>
+      <div class="modal fade" id="vij" tabindex="-1" aria-hidden="true">
+        <div class=" modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1>Login</h1>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label for="uname" class="form-label fs-4">E-mail</label>
+                        <input type="email" id="uname" class="form-control">
+                        <label for="uname" class="form-label fs-4">Password</label>
+                        <input type="password" id="uname" class="form-control">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <div class="form-group mt-5 justify-content-center">
+                        <button type="submit" class="btn btn-primary ">Login</button>
+                        <button type="reset" class="btn btn-primary ">Cancel</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+    </div>
+  <div class="container-fluid my-4 mt-1">
+    <div id="cric" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="bs11.jpg" class="d-block w-100" alt="photo">
+        </div>
+        <div class="carousel-item">
+          <img src="bs2.png" class="d-block w-100" alt="photo">
+        </div>
+        <div class="carousel-item">
+          <img src="bs1.png" class="d-block w-100" alt="photo">
+        </div>
+        <div class="carousel-item">
+          <img src="bs2.jpg" class="d-block w-100" alt="photo">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#cric" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#cric" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+  <div class="container-fluid">
+    <div class="row">
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <img src="gill.png" class="img-fluid">
+                </div>
+                <div class="card-body">
+                    <ul>
+                        <li>Name: Shubman Gill</li>
+                        <li>Age: 25</li>
+                        <li>Rank: 1 (batting)</li>
+                        <li>Role: Batsman</li>
+                        <li>Birth place: Punjab</li>
+                        <li>Action: Right-hand batsman</li>
+                        <li>Teams: India, India U-19, KKR, GT, Punjab, North Zone</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <button class="text-center">Know more</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <img src="rank2.png" class="img-fluid">
+                </div>
+                <div class="card-body">
+                    <ul>
+                        <li>Name: Virat Kohli</li>
+                        <li>Age: 36</li>
+                        <li>Rank: 2 (batting)</li>
+                        <li>Role: Batsman</li>
+                        <li>Birth place: Delhi</li>
+                        <li>Action: Right-hand batsman</li>
+                        <li>Teams: India, RCB, Delhi</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <button class="text-center">Know more</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <img src="rank3.png" class="img-fluid">
+                </div>
+                <div class="card-body">
+                    <ul>
+                        <li>Name: Rohit Sharma</li>
+                        <li>Age: 38</li>
+                        <li>Rank: 3 (batting)</li>
+                        <li>Role: Batsman</li>
+                        <li>Birth place: Nagpur</li>
+                        <li>Action: Right-hand batsman</li>
+                        <li>Teams: India, MI</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <button class="text-center">Know more</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <img src="rank4.png" class="img-fluid">
+                </div>
+                <div class="card-body">
+                    <ul>
+                        <li>Name: KL Rahul</li>
+                        <li>Age: 33</li>
+                        <li>Rank: 4</li>
+                        <li>Role: Batsman</li>
+                        <li>Birth place: Karnataka</li>
+                        <li>Action: Right-hand batsman</li>
+                        <li>Teams: India, LSG, Punjab</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <button class="text-center">Know more</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <img src="rank5.png" class="img-fluid">
+                </div>
+                <div class="card-body">
+                    <ul>
+                        <li>Name: Hardik Pandya</li>
+                        <li>Age: 32</li>
+                        <li>Rank: 5</li>
+                        <li>Role: All-rounder</li>
+                        <li>Birth place: Gujarat</li>
+                        <li>Action: Right-hand batsman, Right-arm bowler</li>
+                        <li>Teams: India, MI, GT</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <button class="text-center">Know more</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <img src="rank6.png" class="img-fluid">
+                </div>
+                <div class="card-body">
+                    <ul>
+                        <li>Name: Jasprit Bumrah</li>
+                        <li>Age: 32</li>
+                        <li>Rank: 1 (bowling)</li>
+                        <li>Role: Bowler</li>
+                        <li>Birth place: Gujarat</li>
+                        <li>Action: Right-arm fast</li>
+                        <li>Teams: India, MI</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <button class="text-center">Know more</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <img src="pant.png" class="img-fluid">
+                </div>
+                <div class="card-body">
+                    <ul>
+                        <li>Name: Rishabh Pant</li>
+                        <li>Age: 28</li>
+                        <li>Rank: 7</li>
+                        <li>Role: Wicketkeeper-Batsman</li>
+                        <li>Birth place: Uttarakhand</li>
+                        <li>Action: Left-hand batsman</li>
+                        <li>Teams: India, DC</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <button class="text-center">Know more</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <img src="surya.png" class="img-fluid">
+                </div>
+                <div class="card-body">
+                    <ul>
+                        <li>Name: Suryakumar Yadav</li>
+                        <li>Age: 34</li>
+                        <li>Rank: 8</li>
+                        <li>Role: Batsman</li>
+                        <li>Birth place: Mumbai</li>
+                        <li>Action: Right-hand batsman</li>
+                        <li>Teams: India, MI</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <button class="text-center">Know more</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <img src="jaddu.png" class="img-fluid">
+                </div>
+                <div class="card-body">
+                    <ul>
+                        <li>Name: Ravindra Jadeja</li>
+                        <li>Age: 37</li>
+                        <li>Rank: 9</li>
+                        <li>Role: All-rounder</li>
+                        <li>Birth place: Gujarat</li>
+                        <li>Action: Left-hand batsman, Left-arm spinner</li>
+                        <li>Teams: India, CSK</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <button class="text-center">Know more</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <img src="rank10.png" class="img-fluid">
+                </div>
+                <div class="card-body">
+                    <ul>
+                        <li>Name: Mohammed Siraj</li>
+                        <li>Age: 31</li>
+                        <li>Rank: 10</li>
+                        <li>Role: Bowler</li>
+                        <li>Birth place: Hyderabad</li>
+                        <li>Action: Right-arm fast</li>
+                        <li>Teams: India, RCB</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <button class="text-center">Know more</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <img src="rank11.png" class="img-fluid">
+                </div>
+                <div class="card-body">
+                    <ul>
+                        <li>Name: Yuzvendra Chahal</li>
+                        <li>Age: 35</li>
+                        <li>Rank: 11</li>
+                        <li>Role: Bowler</li>
+                        <li>Birth place: Haryana</li>
+                        <li>Action: Leg spinner</li>
+                        <li>Teams: India, RR</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <button class="text-center">Know more</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <img src="rank12.png" class="img-fluid">
+                </div>
+                <div class="card-body">
+                    <ul>
+                        <li>Name: Kuldeep Yadav</li>
+                        <li>Age: 31</li>
+                        <li>Rank: 12</li>
+                        <li>Role: Bowler</li>
+                        <li>Birth place: Kanpur</li>
+                        <li>Action: Left-arm chinaman</li>
+                        <li>Teams: India, DC</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <button class="text-center">Know more</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<footer class="mt-5 vij">
+    <hr>
+     <div class="container-fluid">
+      <div class="row">
+        <div class="col-md-4 text-center">
+          <ul>
+            <li>
+              <h4 class="text-center">Quick Links</h4>
+            </li>
+            <li><a href="livescore.html">Live Score</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="ranking.html">Ranking</a></li>
+            <li><a href="ranking.html">Ranking</a></li>
+            <li><a href="ranking.html">Ranking</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 text-center">
+          <h4>About Us</h4>
+          <p>CricketLive brings you real-time cricket scores, ball-by-ball updates, match schedules, and the latest cricket news from around the globe. Whether it’s international matches, T20 leagues, or domestic tournaments, we keep fans connected to every moment of the game</p>
+        </div>
+        <div class="col-md-4 text-center">
+          <ul>
+            <li><h4 class="text-center">Follow US</h4></li>
+            <li><a href="#">FaceBook</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+     </div> 
+     <hr>
+     <div class="text-center">
+      © 2025 CricketLive. All Rights Reserved.
+     </div>
+  </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
